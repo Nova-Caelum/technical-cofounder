@@ -30,7 +30,7 @@ jobs:
       issues: write
       actions: read
       id-token: write
-    uses: Nova-Caelum/devops-lead/.github/workflows/devops-lead-pr-review.yml@9bafb290bf2473beedfdcbd4cb7461ccdb82064b
+    uses: Nova-Caelum/devops-lead/.github/workflows/devops-lead-pr-review.yml@96e166cb2cbefbf408c3f25a3739e962cb216a76
     secrets: inherit
     with:
       persona_source_repo: 'Nova-Caelum/devops-lead'
